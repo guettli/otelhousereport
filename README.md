@@ -10,7 +10,9 @@ query the tool ran is gone — including the `--logs` section, which only showed
 `otel_logs` lines joined to error spans. The trace-reading code was removed;
 the binary now prints a retirement notice and exits non-zero.
 
-For the last working version, see the git history before this change.
+The last working version is commit
+[`f65de88`](https://github.com/guettli/otelhousereport/tree/f65de88)
+(`go install github.com/guettli/otelhousereport@f65de88`).
 
 ## License
 
